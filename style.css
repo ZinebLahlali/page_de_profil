@@ -1,0 +1,62 @@
+.kamera , .book{
+    width: 30px;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+}
+.profil{
+    display: flex;
+    justify-content: end;
+    gap: 30px;
+}
+.foto{
+    width: 90px;
+    height: 100px;
+    border-radius: 50%;
+    margin-left: 130px;
+}
+.done{
+    display: block;
+    justify-content: center;
+    justify-items: center;
+    margin-bottom: 40px;
+}
+#up{
+    color: gray;
+}
+.btn{
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 60px;
+}
+#post{
+    border-radius: 60px;
+    width: 100px;
+    background-color: white;
+    margin-bottom: 40px;
+
+}
+.icons, .words{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    justify-content: center;
+    justify-items: center;
+    gap: 10px;
+    
+}
+.words{
+    margin-bottom: 40px;
+
+}
+footer div{
+     display: grid;
+     grid-template-columns: repeat(5,1fr);
+     justify-content: center;
+     gap: 10px;
+     margin-left: 40px;
+}
+
+
